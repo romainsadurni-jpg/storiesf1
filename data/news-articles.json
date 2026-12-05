@@ -115391,5 +115391,44 @@
     "dismissed": false,
     "storyPath": "articles/formula1-com-officiel-pierre-wache-1796429537508.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-rumour-harsh",
+    "title": "Toto Wolff makes new admission after damming Cadillac F1 sale comments",
+    "summary": "Toto Wolff made a new, honest admission over the Cadillac F1 sale rumours, but stands by the foundations for his concerns.",
+    "author": null,
+    "publishedAt": "2026-12-05T05:26:49.000Z",
+    "fetchedAt": "2026-12-05T06:30:48.931Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-toto-wolff-1796452355525.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
+    "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief",
+    "summary": "Bad-tempered Jeddah race leaves Hamilton and Verstappen tied on points",
+    "author": "Keith Collantine",
+    "publishedAt": "2026-12-05T00:01:00.000Z",
+    "fetchedAt": "2026-12-05T06:30:49.165Z",
+    "source": "RaceFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/racefans-lewis-hamilton-1796452458053.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/",
+    "title": "Lewis Hamilton gets Ferrari reality check as Kendall Jenner tells all - F1 News Today",
+    "summary": "Ferrari boss Fred Vasseur has made it clear that Lewis Hamilton is not the one calling the shots and making decisions in Maranello.",
+    "author": "Graham Shaw",
+    "publishedAt": "2026-12-05T06:30:00.000Z",
+    "fetchedAt": "2026-12-05T06:30:49.246Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-lewis-hamilton-1796452528167.png",
+    "storySkipReason": null
   }
 ]
