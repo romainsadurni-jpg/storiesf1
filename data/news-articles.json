@@ -116782,5 +116782,18 @@
     "dismissed": false,
     "storyPath": "articles/racefans-max-verstappen-1796514678167.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-qualifying-reaction",
+    "title": "‘Incredibly tough’ – Oscar Piastri makes key McLaren admission at Abu Dhabi Grand Prix",
+    "summary": "McLaren sits behind Red Bull on countback in the Constructors' standings, with Oscar Piastri set to start fifth in Abu Dhabi.",
+    "author": null,
+    "publishedAt": "2026-12-06T00:02:02.000Z",
+    "fetchedAt": "2026-12-06T03:30:54.476Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-oscar-piastri-1796528002628.png",
+    "storySkipReason": null
   }
 ]
