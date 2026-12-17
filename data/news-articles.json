@@ -126168,5 +126168,44 @@
     "dismissed": false,
     "storyPath": "articles/the-race-mark-walter-1797452380426.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094328/f1-aston-martin-honda-president-keiichi-yasuda-comeback/",
+    "title": "New Honda president targets huge Aston Martin comeback: 'We are vigorously preparing'",
+    "summary": "Incoming Honda Racing Corporation (HRC) president Keiichi Yasuda has insisted that the company is ready to fight back after a rough 2026 season.",
+    "author": "Chris Deeley",
+    "publishedAt": "2026-12-16T21:28:00.000Z",
+    "fetchedAt": "2026-12-17T01:09:56.996Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-keiichi-yasuda-1797469839622.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094336/f1-mclaren-gianpiero-lambiase-andrea-stella-new-role-july-2027/",
+    "title": "McLaren announce Gianpiero Lambiase F1 role as Andrea Stella relieved of interim duties",
+    "summary": "Gianpiero Lambiase's official role at McLaren has been confirmed by the team ahead of his arrival.",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-16T20:44:00.000Z",
+    "fetchedAt": "2026-12-17T01:09:56.996Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-andrea-stella-1797469908026.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094341/f1-lewis-hamilton-christian-horner-ralf-schumacher-ferrari-replace-fred-vasseur/",
+    "title": "Lewis Hamilton 'wants' Christian Horner at Ferrari according to F1 insider",
+    "summary": "Ralf Schumacher claims that Lewis Hamilton would not have an issue with Christian Horner joining him at Ferrari.",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-16T19:58:00.000Z",
+    "fetchedAt": "2026-12-17T01:09:56.996Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-christian-horner-1797469928712.png",
+    "storySkipReason": null
   }
 ]
