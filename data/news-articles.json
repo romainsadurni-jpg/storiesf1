@@ -127078,5 +127078,44 @@
     "dismissed": false,
     "storyPath": "articles/formula1-com-officiel-benedetto-vigna-1797535953426.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+    "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
+    "summary": "McLaren CEO Zak Brown has reacted to the surprise departure of Fred Vasseur from Ferrari, putting out a respectful tribute to his former rival on social media.",
+    "author": "Chris Deeley",
+    "publishedAt": "2026-12-17T21:45:00.000Z",
+    "fetchedAt": "2026-12-17T22:55:40.394Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-zak-brown-1797548305998.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094364/f1-ferrari-fred-vasseur-replacement-benedetto-vigna-deadline-set/",
+    "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
+    "summary": "Ferrari have revealed the deadline for when they will announce the replacement for departed team principal Fred Vasseur.",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-17T20:45:00.000Z",
+    "fetchedAt": "2026-12-17T22:55:40.394Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-benedetto-vigna-1797548402806.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
+    "title": "Former F1 star faces six-year jail threat in €48m luxury car scandal",
+    "summary": "Former F1 driver Adrian Sutil is on trial facing accusations in relation to dealings with luxury cars with damages reported of around €48m (£37.8m)",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-17T19:45:00.000Z",
+    "fetchedAt": "2026-12-17T22:55:40.394Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-adrian-sutil-1797548482457.png",
+    "storySkipReason": null
   }
 ]
