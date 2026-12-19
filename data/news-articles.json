@@ -127845,5 +127845,57 @@
     "dismissed": false,
     "storyPath": "articles/gpfans-matteo-togninalli-1797635355430.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/",
+    "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
+    "summary": "Ferrari have hinted that they are ready to consider Christian Horner as their new F1 team principal.",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-19T07:28:00.000Z",
+    "fetchedAt": "2026-12-19T07:47:19.762Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-christian-horner-1797666538704.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/",
+    "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
+    "summary": "The F1 chief axed by Ferrari on Friday reportedly played a pivotal role in accidentally preventing a Lewis Hamilton race victory.",
+    "author": "Graham Shaw",
+    "publishedAt": "2026-12-19T06:30:00.000Z",
+    "fetchedAt": "2026-12-19T07:47:19.762Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-christian-horner-1797666593760.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-contract-michael-schumacher-number-one-ralf-schumacher",
+    "title": "Lewis Hamilton Ferrari contract missing key Michael Schumacher element, says Ralf",
+    "summary": "\"I really can’t explain why Lewis Hamilton doesn’t have something like that in his contract...\"",
+    "author": null,
+    "publishedAt": "2026-12-19T07:06:15.000Z",
+    "fetchedAt": "2026-12-19T07:47:19.841Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-lewis-hamilton-1797666654125.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/toto-wolff-absurd-abuse-kimi-antonelli-video",
+    "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli",
+    "summary": "Kimi Antonelli received online criticism after a video message was played at a political event.",
+    "author": null,
+    "publishedAt": "2026-12-19T06:02:59.000Z",
+    "fetchedAt": "2026-12-19T07:47:19.841Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-toto-wolff-1797666706052.png",
+    "storySkipReason": null
   }
 ]
