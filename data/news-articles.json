@@ -128339,5 +128339,70 @@
     "dismissed": false,
     "storyPath": "articles/formula1-com-officiel-kimi-antonelli-1797703533362.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/why-winless-f1-2026-has-oscar-piastri-confident-of-2027-rebound",
+    "title": "Why winless F1 2026 has Oscar Piastri confident of 2027 rebound",
+    "summary": "The F1 2026 season wasn't the easiest for Oscar Piastri.",
+    "author": null,
+    "publishedAt": "2026-12-19T20:01:31.000Z",
+    "fetchedAt": "2026-12-19T21:01:20.210Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-oscar-piastri-1797714193544.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094455/sergio-perez-names-title-favourite-f1-2027/",
+    "title": "Sergio Perez names title favourite for 2027 F1 season: 'Best engine there is'",
+    "summary": "Kimi Antonelli was a runaway F1 champion in 2026, but the young Italian may have a short reign if Cadillac star Sergio Perez is to be believed.",
+    "author": "Graham Shaw",
+    "publishedAt": "2026-12-19T20:45:00.000Z",
+    "fetchedAt": "2026-12-19T21:01:20.306Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-sergio-perez-1797714257948.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094453/ferrari-strict-conditions-fred-vasseur-replacement-team-principal/",
+    "title": "Ferrari set strict conditions for Fred Vasseur’s replacement",
+    "summary": "Ferrari CEO and interim F1 boss Benedetto Vigna has set out strict criteria in the team's search for a new team principal.",
+    "author": "Simmey Hannifin Donaldson",
+    "publishedAt": "2026-12-19T19:58:00.000Z",
+    "fetchedAt": "2026-12-19T21:01:20.306Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-benedetto-vigna-1797714328455.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094461/kimi-antonelli-stunned-homecoming-imola-mercedes/",
+    "title": "Welcome to Kimola! Antonelli stunned as 20,000 turn out for epic homecoming",
+    "summary": "Mercedes star Kimi Antonelli rounded out his year with an emotional last F1 outing in front of an adoring home crowd at Imola on Sunday, with reports suggesting as many as 20,000 people were present.",
+    "author": "Simmey Hannifin Donaldson",
+    "publishedAt": "2026-12-19T18:45:00.000Z",
+    "fetchedAt": "2026-12-19T21:01:20.306Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-kimi-antonelli-1797714390173.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
+    "title": "Which drivers made the most profit for bettors in 2026?",
+    "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
+    "author": " Formula 1 ",
+    "publishedAt": null,
+    "fetchedAt": "2026-12-19T21:01:20.552Z",
+    "source": "Formula1.com (officiel)",
+    "sourceCategory": "official",
+    "dismissed": false,
+    "storyPath": "articles/formula1-com-officiel-les-pilotes-1797714416627.png",
+    "storySkipReason": null
   }
 ]
