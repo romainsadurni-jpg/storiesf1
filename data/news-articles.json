@@ -128859,5 +128859,57 @@
     "dismissed": false,
     "storyPath": "articles/gpfans-aston-martin-1797793852694.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/oscar-piastri-bogey-tracks-f1-2026-mclaren-curse",
+    "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026",
+    "summary": "\"It's not surprising that it's been a more challenging season.\"",
+    "author": null,
+    "publishedAt": "2026-12-20T20:01:07.000Z",
+    "fetchedAt": "2026-12-20T22:18:59.054Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-oscar-piastri-1797805233258.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/",
+    "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
+    "summary": "Former F1 driver and Sky Sports pundit Karun Chandhok has praised Racing Bulls chief Alan Permane for battling hard to keep Liam Lawson.",
+    "author": "Simmey Hannifin Donaldson",
+    "publishedAt": "2026-12-20T21:30:00.000Z",
+    "fetchedAt": "2026-12-20T22:18:59.141Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-alan-permane-1797805299174.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/",
+    "title": "F1 named its best-dressed drivers of 2026 - Lewis Hamilton and Max Verstappen made the list",
+    "summary": "The 2026 F1 season might be over, but as we head into the festive period, the stars of the sport continue to occupy our timelines.",
+    "author": "Simmey Hannifin Donaldson",
+    "publishedAt": "2026-12-20T20:45:00.000Z",
+    "fetchedAt": "2026-12-20T22:18:59.141Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-lewis-hamilton-et-max-verstappen-1797805347071.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/",
+    "title": "Ferrari were stunned by Vasseur bombshell - now the clock is ticking",
+    "summary": "Fred Vasseur's resignation leaves Ferrari facing another crisis ahead of the 2027 F1 season, according to reports from Italy.",
+    "author": "Graham Shaw",
+    "publishedAt": "2026-12-20T19:58:00.000Z",
+    "fetchedAt": "2026-12-20T22:18:59.141Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-ferrari-1797805396951.png",
+    "storySkipReason": null
   }
 ]
