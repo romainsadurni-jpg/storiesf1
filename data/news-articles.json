@@ -128924,5 +128924,57 @@
     "dismissed": false,
     "storyPath": "articles/motorsport-com-f1-eddie-irvine-1797816322135.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/fred-vasseur-lewis-hamilton-charles-leclerc-prediction",
+    "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites",
+    "summary": "Fred Vasseur resigned from his role as Ferrari team principal last week.",
+    "author": null,
+    "publishedAt": "2026-12-21T07:24:20.000Z",
+    "fetchedAt": "2026-12-21T07:39:08.875Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-fred-vasseur-1797838913819.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/features/max-verstappen-named-best-driver-f1-history-lewis-hamilton",
+    "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated",
+    "summary": "Some of the sport's greatest names didn't make the cut.",
+    "author": null,
+    "publishedAt": "2026-12-21T06:01:48.000Z",
+    "fetchedAt": "2026-12-21T07:39:08.875Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-max-verstappen-1797839135808.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/",
+    "title": "James Vowles lifts the lid on Williams nightmare: 'That's your real bad news story'",
+    "summary": "Williams chief James Vowles has opened up on the Grove-based outfit's nightmare F1 season, revealing the exact moment he started to realise things were going wrong ahead of the campaign.",
+    "author": "Simmey Hannifin Donaldson",
+    "publishedAt": "2026-12-21T07:14:00.000Z",
+    "fetchedAt": "2026-12-21T07:39:08.975Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-james-vowles-1797839229242.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
+    "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
+    "summary": "Jeremy Clarkson has slammed Lewis Hamilton following the F1 star's comments on the super-rich.",
+    "author": "Graham Shaw",
+    "publishedAt": "2026-12-21T06:30:00.000Z",
+    "fetchedAt": "2026-12-21T07:39:08.975Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-lewis-hamilton-1797839309315.png",
+    "storySkipReason": null
   }
 ]
