@@ -130627,5 +130627,70 @@
     "dismissed": false,
     "storyPath": "articles/motorsport-com-f1-fernando-alonso-1798080487241.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+    "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+    "summary": "Even during Formula 1's winter break between seasons, the teams' factories are usually a hive of activity, with teams working on their new cars and power unit manufacturers developing their engines. Over Christmas and New Year, however, the FIA imposes a mandatory shutdown during which much of Formula 1's development work must come to a halt. The relevant provisions are set out in Article F3 ...Keep reading",
+    "author": null,
+    "publishedAt": "2026-12-24T08:39:51.000Z",
+    "fetchedAt": "2026-12-24T09:30:48.078Z",
+    "source": "Motorsport.com — F1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/motorsport-com-f1-fia-1798104730771.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
+    "title": "Max Verstappen ‘Formula 3’ tactic called out by Ferrari icon as Hamilton, Russell praised",
+    "summary": "\"Verstappen just cuts everybody off, more like it was in Formula 3...\"",
+    "author": null,
+    "publishedAt": "2026-12-24T07:52:37.000Z",
+    "fetchedAt": "2026-12-24T09:30:48.351Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-max-verstappen-1798104779529.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/fred-vasseur-reveals-critical-ferrari-mistake",
+    "title": "Fred Vasseur reveals critical mistake that harmed final Ferrari season",
+    "summary": "Ferrari has plenty of room for improvement in 2027, according to Fred Vasseur.",
+    "author": null,
+    "publishedAt": "2026-12-24T06:02:57.000Z",
+    "fetchedAt": "2026-12-24T09:30:48.351Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-fred-vasseur-1798104818816.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094587/christian-horner-john-elkann-favourite-ferrari-team-principal-massimo-rivola-talks-cool/",
+    "title": "Horner emerges as Elkann's Ferrari favourite after Rivola talks cool",
+    "summary": "John Elkann is reportedly pushing for Christian Horner to become the Scuderia's next team principal, with the Ferrari chairman said to be the primary backer of the former Red Bull boss.",
+    "author": "Simmey Hannifin Donaldson",
+    "publishedAt": "2026-12-24T07:58:00.000Z",
+    "fetchedAt": "2026-12-24T09:30:48.411Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-christian-horner-1798104851367.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
+    "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | Formula 1",
+    "summary": "Andrea Kimi Antonelli had a record-smashing run to the title. Here are all the most notable statistics from the 2026 Formula 1 season.",
+    "author": "Keith Collantine",
+    "publishedAt": "2026-12-24T07:15:21.000Z",
+    "fetchedAt": "2026-12-24T09:30:48.592Z",
+    "source": "RaceFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/racefans-kimi-antonelli-1798104873216.png",
+    "storySkipReason": null
   }
 ]
