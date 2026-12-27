@@ -131953,5 +131953,83 @@
     "dismissed": false,
     "storyPath": "articles/autosport-f1-nikolas-tombazis-1798387841683.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
+    "title": "Oscar Piastri at odds with McLaren over F1 2026 difficulties",
+    "summary": "Oscar Piastri had a hard time adapting to F1's new 2026 cars.",
+    "author": null,
+    "publishedAt": "2026-12-27T18:09:17.000Z",
+    "fetchedAt": "2026-12-27T20:05:12.641Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-oscar-piastri-1798402007047.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/news/sergio-perez-f1-2026-cadillac-than-red-bull",
+    "title": "Why Sergio Perez is driving better at Cadillac than Red Bull",
+    "summary": "No points in 2026, but Sergio Perez believes he's driving better than ever.",
+    "author": null,
+    "publishedAt": "2026-12-27T16:08:20.000Z",
+    "fetchedAt": "2026-12-27T20:05:12.641Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-sergio-perez-1798402072865.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/",
+    "title": "Lewis Hamilton reveals crucial factor needed for V8 engines when they return to F1",
+    "summary": "Seven-time F1 champion Lewis Hamilton has discussed the planned return of V8 engines to the sport in 2030.",
+    "author": "Chris Deeley",
+    "publishedAt": "2026-12-27T19:55:00.000Z",
+    "fetchedAt": "2026-12-27T20:05:12.889Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-lewis-hamilton-1798402131247.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
+    "title": "Adrian Newey's Aston Martin 2027 chassis 'could be the best on the F1 grid'",
+    "summary": "Aston Martin could have the best chassis on the F1 grid for the start of the 2027 season according to reports in Spain.",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-27T18:44:00.000Z",
+    "fetchedAt": "2026-12-27T20:05:12.889Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-adrian-newey-1798402193580.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/",
+    "title": "Max Verstappen takes huge swipe at George Russell with Mercedes quip",
+    "summary": "It's dangerous to believe that you know what's going through an F1 driver's mind at any given time.",
+    "author": "Chris Deeley",
+    "publishedAt": "2026-12-27T17:45:00.000Z",
+    "fetchedAt": "2026-12-27T20:05:12.889Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-max-verstappen-1798402238226.png",
+    "storySkipReason": null
+  },
+  {
+    "url": "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/",
+    "title": "McLaren 'change plans on new 2027 F1 car' and could now be last to unveil new design",
+    "summary": "The McLaren team plans to take a completely different approach with the MCL41 in 2027 after a difficult championship defence.",
+    "author": "Dan Ripley",
+    "publishedAt": "2026-12-27T16:28:00.000Z",
+    "fetchedAt": "2026-12-27T20:05:12.889Z",
+    "source": "GPFans",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/gpfans-mclaren-1798402281893.png",
+    "storySkipReason": null
   }
 ]
