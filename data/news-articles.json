@@ -134111,5 +134111,18 @@
     "dismissed": false,
     "storyPath": "articles/formula1-com-officiel-lando-norris-1798741883614.png",
     "storySkipReason": null
+  },
+  {
+    "url": "https://www.planetf1.com/features/australias-greatest-f1-drivers-oscar-piastri-daniel-ricciardo",
+    "title": "Why Oscar Piastri misses the podium of Australia’s greatest F1 drivers",
+    "summary": "Where does Oscar Piastri figure in Australia's greatest F1 drivers?",
+    "author": null,
+    "publishedAt": "2026-12-31T18:51:48.000Z",
+    "fetchedAt": "2026-12-31T23:33:47.736Z",
+    "source": "PlanetF1",
+    "sourceCategory": "news",
+    "dismissed": false,
+    "storyPath": "articles/planetf1-oscar-piastri-1798760111326.png",
+    "storySkipReason": null
   }
 ]
